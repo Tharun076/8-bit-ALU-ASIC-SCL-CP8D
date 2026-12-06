@@ -50,7 +50,13 @@ The generated GDSII layout was evaluated using the SCL physical verification run
 │
 ├── GDSII/
 │   └── OS0031_alu8_04122026_v0.gds
-│
+## Complete Chip Layout
+
+![8-bit ALU Complete Chip Layout](ALU_Complete_Chip_Layout.png)
+## Complete Chip Layout
+│## Complete Chip Layout
+
+
 └── PHYSICAL_VERIFICATION/
     ├── OS0031_alu8_04122026_v0_drc.txt
     └── OS0031.lvsdb
