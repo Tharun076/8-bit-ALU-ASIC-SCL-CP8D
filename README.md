@@ -38,29 +38,25 @@ The generated GDSII layout was evaluated using the SCL physical verification run
 
 ```text
 8-bit-ALU-ASIC-SCL-CP8D/
-│
 ├── RTL/
 │   └── alu8.v
-│
 ├── TESTBENCH/
 │   └── alu8_tb.v
-│
 ├── SIMULATION/
 │   └── alu8_tb.vcd
-│
 ├── GDSII/
 │   └── OS0031_alu8_04122026_v0.gds
-## Complete Chip Layout
+```
+
+## GDSII Layout
+
+The complete GDSII layout is available in the `GDSII` directory.
+
+**File:** `OS0031_alu8_04122026_v0.gds`
+
+### Complete Chip Layout
 
 ![8-bit ALU Complete Chip Layout](ALU_Complete_Chip_Layout.png)
-## Complete Chip Layout
-│## Complete Chip Layout
-
-
-└── PHYSICAL_VERIFICATION/
-    ├── OS0031_alu8_04122026_v0_drc.txt
-    └── OS0031.lvsdb
-```
 
 ## Simulation Results
 
@@ -78,21 +74,15 @@ The waveform generated during simulation is available in the `SIMULATION` direct
 
 The generated GDSII layout was checked using the SCL CP8D KLayout verification runsets.
 
-### DRC – Design Rule Check
+### DRC — Design Rule Check
 
 - Result: PASS
 - No violation markers were recorded in the supplied DRC report.
 
-### LVS – Layout Versus Schematic
+### LVS — Layout Versus Schematic
 
 - Result: PASS
 - The reference and extracted netlists matched.
-
-## GDSII Layout
-
-The generated GDSII file is available in the `GDSII` directory.
-
-**File:** `OS0031_alu8_04122026_v0.gds`
 
 ## Tools and Technologies
 
